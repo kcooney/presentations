@@ -2,6 +2,8 @@
 
 This repo contains slides and code for presentations I am working on for the Gear Heads ([FRC 2813](https://team2813.com/)).
 
+- [Branching in Git](https://team2813.com/decks/git-branching/)
+
 ## Dependencies
 
 - [TypeScript]
