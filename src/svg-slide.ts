@@ -129,7 +129,7 @@ export class GitSvgSlide implements Slide {
         return false;
       }
 
-      const animate = this.slide.config.animate ?? false;
+      const animate = this.slide.config.animate ?? true;
       if (animate) {
         renderer.startTransition();
       }
